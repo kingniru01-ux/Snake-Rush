@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><body style="background:#222;color:#fff;text-align:center">
+<p>512 वाले को दबाकर रखो, Download image</p>
+<img id="a"><p>192 वाला</p><img id="b">
+<script>
+function make(s){
+  var c=document.createElement('canvas');c.width=c.height=s;
+  var x=c.getContext('2d'),u=s/8;
+  x.fillStyle='#0f172a';x.fillRect(0,0,s,s);
+  x.fillStyle='#22c55e';
+  [[1,5],[2,5],[3,5],[3,4],[3,3],[4,3],[5,3],[5,4]].forEach(function(p){
+    x.fillRect(p[0]*u+u*0.06,p[1]*u+u*0.06,u*0.88,u*0.88);});
+  x.fillStyle='#facc15';x.fillRect(6*u+u*0.2,2*u+u*0.2,u*0.6,u*0.6);
+  return c.toDataURL('image/png');
+}
+a.src=make(512);b.src=make(192);
+</script></body></html>
