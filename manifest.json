@@ -1,9 +1,22 @@
 {
   "name": "Snake Rush",
   "short_name": "Snake Rush",
+  "description": "Classic snake game. Eat, grow and beat your best score.",
   "start_url": "/Snake-Rush/",
   "scope": "/Snake-Rush/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#00c853"
+  "background_color": "#0f172a",
+  "theme_color": "#22c55e",
+  "icons": [
+    {
+      "src": "download%20(1).png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "download.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
